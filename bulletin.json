@@ -1,44 +1,44 @@
 {
   "changelog": [
     {
+      "date": "DEC 4, 2026",
+      "title": "CONTRACTS REWORKED",
+      "body": "Three new daily contracts each day, and unfinished ones carry over for up to 3 days. Finishing all of one day's dailies pays a bonus.\nA new weekly contract rewards completing 10 dailies.\nStory, run and bot battles now count too, though bot matches don't count as wins.\nPin contracts to track them on the world map."
+    },
+    {
+      "date": "DEC 4, 2026",
+      "title": "CLEANER MAP AND MENUS",
+      "body": "The map's top bar is now a set of compact icons. Hover one to see what it does.\nThe duel menu has been restyled to match.\nThe main menu now links straight to your contracts and unopened packs."
+    },
+    {
+      "date": "DEC 3, 2026",
+      "title": "NEW ELITE CARDS",
+      "body": "21 new units, including elite Liberators, Bandits, Terrorists and Counter-Terrorists.\nNew traits and abilities arrive with them, and some existing cards have been rebalanced, including their rarities."
+    },
+    {
+      "date": "DEC 1, 2026",
+      "title": "BOUNTIES AND THE STORE",
+      "body": "Earn Bounties from story missions, runs, PvP matches and contracts, then spend them on packs in the new Store."
+    },
+    {
+      "date": "DEC 1, 2026",
+      "title": "13 NEW SPELLS",
+      "body": "Remantle, Stim Shot, Sentry Protocol, Incendiary, Shock, Acid and Frost Ammo, Lacerate, Cold Snap, Provoke, Firestorm, Piercing Round and Haemorrhage."
+    },
+    {
+      "date": "NOV 28, 2026",
+      "title": "CAMPAIGN UPDATE",
+      "body": "Story bosses now bring their own spells and trinkets, and story bots play harder.\nSide missions stand apart on the mission board, and each act now opens with an introduction.\nThe Remantler goes up to a fourth quality, Masterwork, and upgrades now boost ability numbers too.\nSurvival stages last at least 15 turns."
+    },
+    {
+      "date": "NOV 27, 2026",
+      "title": "FASTER CASTS AND FIXES",
+      "body": "Your own spells and trinkets now resolve faster, and the final blow of a battle lands with more weight.\nVarious fixes to saving, the tutorial and the campaign.\nBandits and other weaker cards have been buffed."
+    },
+    {
       "date": "NOV 22, 2026",
       "title": "NEW SYNERGIES",
       "body": "Spiked Carapace now hits back with 15 melee damage, and the host's on-hit trinkets (Flame, Poison, Shock...) land on whoever attacked it.\nShatter now deals its bonus damage to cards with 10 or more Frost, not only to Frozen cards."
-    },
-    {
-      "date": "NOV 22, 2026",
-      "title": "CLEARER AT LOWER RESOLUTIONS",
-      "body": "Cards, tablet screens and text on the table now look sharper and easier to read at lower screen resolutions."
-    },
-    {
-      "date": "NOV 22, 2026",
-      "title": "BOT AND STARTER PACK CHANGES",
-      "body": "Bots no longer get a free summon now and then. They are given a Reinforcements card instead.\nThe first and final starter packs of the campaign have been rebalanced."
-    },
-    {
-      "date": "NOV 21, 2026",
-      "title": "SHOP AND BOOSTER PACK ANIMATIONS",
-      "body": "Buying from the shop and opening booster packs now play new animations and card glow effects."
-    },
-    {
-      "date": "NOV 21, 2026",
-      "title": "STORY EXPANSION",
-      "body": "The story continues with a new act, new side missions and a lot more dialogue. The Lore tab has been rewritten to match.\nThe campaign map and battle scenes have also had some changes."
-    },
-    {
-      "date": "NOV 21, 2026",
-      "title": "PERFORMANCE",
-      "body": "Battles run smoother, especially with lots of cards, glows and status effects on the table."
-    },
-    {
-      "date": "NOV 15, 2026",
-      "title": "MY DECK, REMANTLER AND SMELTER",
-      "body": "My Deck now groups your cards into Units, Spells and Trinkets and shows six cards to a row. Bars under IN YOUR DECK show how full your deck and trinkets are, and the tab counts now count every copy.\nA hint along the bottom explains it: click a card to move one copy between your deck and storage, right-click to inspect it.\nThe Remantler and Smelter also show six cards to a row."
-    },
-    {
-      "date": "NOV 15, 2026",
-      "title": "MENU TIDY-UP",
-      "body": "Every section of the menu now has its own colour, and tabs, buttons and pop-ups look the same on every page. Buttons that move you on are green, and buttons that delete something are red.\nOptions and Profile now have a background, and the panels on the Multiplayer pages now show properly over their background picture.\nReplay Tutorial is now on the Profile > Stats page. The Missions page no longer shows a note about runs, which gives the missions more room."
     }
   ]
 }
