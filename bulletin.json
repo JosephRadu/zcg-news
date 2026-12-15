@@ -1,5 +1,17 @@
 {
   "changelog": [
+
+
+    {
+      "date": "DEC 15, 2026",
+      "title": "RUNS: NEW ENEMY DECKS",
+      "body": "- 25 new themed enemy decks across all factions, from Plague Choirs and Night Runners to Firebugs and Highway Robbers\n- 8 new run bosses, including The Brood, The Bone King and The Synth Column\n- 5 new minibosses, so every faction now has its own\n- Enemies in many story mission fights now mix up their units, so replays feel less samey\n\nRuns already in progress keep their old map. Start a new run to see the new bosses and minibosses."
+    },
+    {
+      "date": "DEC 15, 2026",
+      "title": "QUALITY OF LIFE & FIXES",
+      "body": "- Choose which cards go to your deck or storage when opening a pack in runs or the story shop\n- Remantler and Smelter now have Deck and Storage tabs\n- You can smelt cards straight from storage, and choose whether to upgrade a deck or stored copy\n- Buying packs with Bounties no longer asks for confirmation\n- Fixed upgraded Medics showing the wrong auto-heal amount\n- Multi-hit abilities now show how many times they hit (e.g. 15x2)\n- Fixed the deck builder's detailed view showing unupgraded ability values"
+    },
     {
       "date": "DEC 4, 2026",
       "title": "CONTRACTS REWORKED",
