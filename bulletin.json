@@ -1,7 +1,20 @@
 {
   "changelog": [
-
-
+    {
+      "date": "DEC 22, 2026",
+      "title": "CARD BINDERS",
+      "body": "- Put your favourite cards on show in your own binder, found under COLLECTION\n- Look through other players' binders from the multiplayer menu, or aim at them in the world and press your Use key\n- Binders are public by default, and you can lock yours\n- Type tcg_binder in console to flip through your own at any time"
+    },
+    {
+      "date": "DEC 22, 2026",
+      "title": "STORY ENDING & ACHIEVEMENTS",
+      "body": "- The story now has an ending, followed by credits\n- Story acts and missions have been reworked, with shorter, clearer dialogue\n- New optional cinematic dialogue setting\n- Runs let you pick a starter deck, with more decks to unlock\n- Many new achievements\n- Bounties are now called Card Essence\n- Opponents have their own faction card backs\n- Every pack opening now uses the same controls"
+    },
+    {
+      "date": "DEC 22, 2026",
+      "title": "BALANCE & NEW EFFECTS",
+      "body": "- The Molotov ability is now Oil Splash: it covers cards in Oil, which Burn ignites\n- Frost Claw and Ice Bolts hit harder\n- Aegis Oppressor is now Aegis Suppressor\n- Cloned cards now have to deploy like any other\n- Active player effects now show what they do\n- Many abilities and statuses have new icons"
+    },
     {
       "date": "DEC 15, 2026",
       "title": "RUNS: NEW ENEMY DECKS",
@@ -51,6 +64,13 @@
       "date": "NOV 22, 2026",
       "title": "NEW SYNERGIES",
       "body": "Spiked Carapace now hits back with 15 melee damage, and the host's on-hit trinkets (Flame, Poison, Shock...) land on whoever attacked it.\nShatter now deals its bonus damage to cards with 10 or more Frost, not only to Frozen cards."
+    }
+  ],
+  "news": [
+    {
+      "date": "DEC 22, 2026",
+      "title": "MEET ZCG, THE ZOMBIE CARD GAME",
+      "body": "The game has a new name, a new logo and a lot of new things to do. The story now runs all the way to an ending, and you can show off your favourite cards in your own binder.\n\nZCG is still being worked on, so expect rough edges and balance changes. Tell us what you find."
     }
   ]
 }
