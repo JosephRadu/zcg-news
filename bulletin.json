@@ -1,9 +1,24 @@
 {
   "changelog": [
     {
+      "date": "DEC 27, 2026",
+      "title": "1.0: 38 NEW CARDS",
+      "body": "- 15 crabs and birds, from the humble Pigeon to the legendary Brood Mother\n- 15 fire and tar cards, including Burnt Brisket, Cremator and Magma Elemental\n- 8 epic and legendary zombies: Blood Angel, Gloom Strider, Marrow Tyrant, Sigil Tyrant, Dread Warrior, Flesh Storm, Lich and Ice Devil\n- All of them can be found in packs"
+    },
+    {
+      "date": "DEC 27, 2026",
+      "title": "1.0: TRADING, FOILS & SKINS",
+      "body": "- Trade cards with anyone on the server under MULTIPLAYER > TRADE. It unlocks after 10 battles won, and you can make 5 trades a day\n- Epic and legendary cards from store packs can now be foils: Super, Ultra, Secret or Ghost Rare\n- 24 skins for card backs, many also for boards and binders, under COLLECTION > SKINS. Earn them from achievements or buy them with Card Essence\n- Store packs now cost 60 to 70 Card Essence"
+    },
+    {
+      "date": "DEC 27, 2026",
+      "title": "1.0: DUELS, STORY & FIXES",
+      "body": "- Damage previews now count Shield Bubble, Tower Shield, Hollow-Point Rounds and Marked\n- Clearer life meter, slot glows and energy previews\n- Opponents take their turns faster\n- The story's endings have been rewritten\n- All settings are now in one list, on the menu and in duels\n- Chat now shows during a duel\n- Lifesteal heals once per hit, and destroyed cards no longer take burn or poison damage\n- Fixed The Chapel Line getting stuck after Fire Control"
+    },
+    {
       "date": "DEC 22, 2026",
       "title": "CARD BINDERS",
-      "body": "- Put your favourite cards on show in your own binder, found under COLLECTION\n- Look through other players' binders from the multiplayer menu, or aim at them in the world and press your Use key\n- Binders are public by default, and you can lock yours\n- Type tcg_binder in console to flip through your own at any time"
+      "body": "- Put your favourite cards on show in your own binder, found under COLLECTION\n- Look through other players' binders from the multiplayer menu\n- Binders are public by default, and you can lock yours\n- Type zcg_binder in console to flip through your own at any time"
     },
     {
       "date": "DEC 22, 2026",
@@ -68,9 +83,14 @@
   ],
   "news": [
     {
+      "date": "DEC 27, 2026",
+      "title": "ZCG IS OUT NOW",
+      "body": "ZCG has left beta and is officially released. Thank you to everyone who played early and told us what needed work.\n\nVersion 1.0 adds 38 new cards, card trading, foil cards, and skins for your card backs, boards and binders. The CHANGELOG tab has the details."
+    },
+    {
       "date": "DEC 22, 2026",
       "title": "MEET ZCG, THE ZOMBIE CARD GAME",
-      "body": "The game has a new name, a new logo and a lot of new things to do. The story now runs all the way to an ending, and you can show off your favourite cards in your own binder.\n\nZCG is still being worked on, so expect rough edges and balance changes. Tell us what you find."
+      "body": "The game has a new name, a new logo and a lot of new things to do. The story now runs all the way to an ending, and you can show off your favourite cards in your own binder."
     }
   ]
 }
