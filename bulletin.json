@@ -1,6 +1,21 @@
 {
   "changelog": [
     {
+      "date": "DEC 29, 2026",
+      "title": "POISON & ACID",
+      "body": "- A card can hold up to 50 Poison. Any more hurts it at once\n- Acid Rain: you now pick the 3 empty enemy slots yourself. Its Acid is down from 450 to 100\n- Acid Attachment now adds Acid worth 75% of the damage dealt, down from 150%\n- The first card to stand in an acid pool now uses it up, and unused pools dry up after 3 turns. This includes pools left by destroyed cards"
+    },
+    {
+      "date": "DEC 29, 2026",
+      "title": "POISON CARDS",
+      "body": "With Poison now hurting at once past 50, these cards have been adjusted:\n- Poison Headcrab: Poison Spit does 50 Poison, down from 90\n- Poison Throw costs 2 energy, up from 1\n- Puke Pus: Poison Puke does 40 Poison to each card, down from 60\n- Bilemire: each lump of bile does 20 Poison, down from 30\n- Alpha Poison Zombie: Overwhelm adds up to 25 damage, down from 30\n- Noxious Bomb does 60 Poison, down from 90\n- Poison Attachment adds Poison worth 75% of the damage dealt, down from 150%"
+    },
+    {
+      "date": "DEC 29, 2026",
+      "title": "DAMAGE OVER TIME",
+      "body": "- Poison, Burn, Bleed, Acid and Shock now hurt a card once a turn, when its owner ends their turn and before their cards attack\n- Attacking or using an ability no longer sets them off\n- A card they destroy doesn't get to attack that turn\n- The attack arrows now take this damage into account\n- Fixed cards losing health to these effects when their attack was refused"
+    },
+    {
       "date": "DEC 28, 2026",
       "title": "DAILY RUNS",
       "body": "- A new run each day under RUNS > DAILY, with the same starter deck, map, enemies and opening hands for everyone\n- You get one scored attempt a day. After that you can replay the run as practice, which doesn't count or pay\n- Tougher fights are worth more points, and winning in fewer turns adds up to 50%\n- If you lose, you keep the points you earned\n- You can stop between fights and continue later\n- Winning pays Card Essence, like any other run\n- Days change at midnight UTC, and a run you have already started can still be finished"
@@ -112,6 +127,11 @@
     }
   ],
   "news": [
+    {
+      "date": "DEC 29, 2026",
+      "title": "POISON, ACID & BLEED",
+      "body": "Damage over time is easier to follow now. Poison, Burn, Bleed, Acid and Shock all hurt your cards at one moment: when you end your turn, just before your cards attack. Attacking or using an ability no longer sets them off.\n\nPoison has become a slow threat that turns deadly. A card can hold 50 of it, and anything past that hurts right away, so keep piling it on.\n\nAcid has been toned down, and you now choose where Acid Rain falls.\n\nThe CHANGELOG tab has the details."
+    },
     {
       "date": "DEC 28, 2026",
       "title": "DAILY RUNS & THEMED PACKS",
