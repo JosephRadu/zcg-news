@@ -1,6 +1,36 @@
 {
   "changelog": [
     {
+      "date": "DEC 28, 2026",
+      "title": "DAILY RUNS",
+      "body": "- A new run each day under RUNS > DAILY, with the same starter deck, map, enemies and opening hands for everyone\n- You get one scored attempt a day. After that you can replay the run as practice, which doesn't count or pay\n- Tougher fights are worth more points, and winning in fewer turns adds up to 50%\n- If you lose, you keep the points you earned\n- You can stop between fights and continue later\n- Winning pays Card Essence, like any other run\n- Days change at midnight UTC, and a run you have already started can still be finished"
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "LEADERBOARDS",
+      "body": "- Three boards under RUNS > LEADERBOARDS: Daily Run, Deepest Run and PvP Wins, each showing the top 50 players\n- Look back at the past week of daily runs\n- Click a daily or deepest run score to see the deck behind it. Decks for today's daily run open up once your own scored run is over\n- Don't want to be listed? Turn off SHOW MY SCORES in the settings"
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "THEMED PACKS",
+      "body": "- Eight undead packs: Infestation, Horde, Contagion, Inferno, Stormfront, Boneyard, Dread and Slaughterhouse\n- Contractor and Bandit Packs join the Liberator and Aegis Packs, and all four now include that faction's gear\n- Themed packs cost 70 Card Essence, and the Undead Pack now costs 60\n- The Arsenal Pack is no longer sold. Look for its cards in the Spell, Attachment, Synergy and Energy Packs\n- Story missions and shops give themed packs too, and run shops lean toward packs that suit your deck\n- Packs you already have can still be opened"
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "86 MORE CARDS",
+      "body": "- 16 cold, water and storm cards, including Wendigo and Wintergeist\n- 14 poison and chemical cards, including Nuclear Terror and Poison Anomaly\n- 15 flesh cards, including Devourer and Amalgam\n- 15 shadow and dread cards, including Cultist and Dread Marshmallow\n- 15 bone, spirit and ancient cards, including Pharaoh and Cosmic Ghoul\n- 9 outcasts, including Deathslinger, Moroi and The Templar\n- The Boomstick trinket and the Rolling Shelf barricade\n- New enemies in runs use them too, such as Hot Zone, Lights Out and The Tickle Family"
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "TOUGHER ENEMIES",
+      "body": "- Going deeper in a run now brings stronger enemy cards from the first fight on, instead of starting over with Commons\n- From depth 1, enemy cards are upgraded: up to Perfected in regular fights, and Masterwork on the deepest bosses\n- Enemies use more spells and trinkets the deeper you go\n- Runs already past their first boss get the tougher enemies too\n- In the later story missions, enemy cards are now Sturdy at first, then Honed\n- Your first map, earlier missions and survival fights are unchanged"
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "NEW DUEL TABLE & MENU",
+      "body": "- A new table to sit and play at, in dark wood and red with brass trim and the ZCG skull. It is used both in the world and in your duels\n- The NEWS and CHANGELOG tabs flash when there is something you haven't read, and new entries are marked NEW"
+    },
+    {
       "date": "DEC 27, 2026",
       "title": "1.0: 38 NEW CARDS",
       "body": "- 15 crabs and birds, from the humble Pigeon to the legendary Brood Mother\n- 15 fire and tar cards, including Burnt Brisket, Cremator and Magma Elemental\n- 8 epic and legendary zombies: Blood Angel, Gloom Strider, Marrow Tyrant, Sigil Tyrant, Dread Warrior, Flesh Storm, Lich and Ice Devil\n- All of them can be found in packs"
@@ -82,6 +112,21 @@
     }
   ],
   "news": [
+    {
+      "date": "DEC 28, 2026",
+      "title": "DAILY RUNS & THEMED PACKS",
+      "body": "Every day there is now a new run that is the same for everyone: same deck, same map, same enemies. Play it for points and see how you did on the new leaderboards. Both are under RUNS.\n\nThe STORE has twelve themed packs too, so you can go after the cards your deck needs. Whether it wants headcrabs, fire or bandits, there is a pack for it.\n\nThe CHANGELOG tab has the details."
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "86 MORE CARDS",
+      "body": "Another 86 cards have joined the packs, on top of the 38 from version 1.0. There are fifteen new legendaries among them, from the ice-cold Wintergeist to the enormous Dread Marshmallow, which has more health than any other card.\n\nYou can also play them on a brand new duel table.\n\nThe CHANGELOG tab has the details."
+    },
+    {
+      "date": "DEC 28, 2026",
+      "title": "THE ENEMY FIGHTS BACK",
+      "body": "You told us that once your cards were upgraded, nothing could stop you. Now enemies upgrade theirs too, in deep runs and in the later story missions, and they bring more spells and trinkets the deeper you go.\n\nThe CHANGELOG tab has the details."
+    },
     {
       "date": "DEC 27, 2026",
       "title": "ZCG IS OUT NOW",
