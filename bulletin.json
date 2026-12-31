@@ -2,6 +2,16 @@
   "changelog": [
     {
       "date": "DEC 31, 2026",
+      "title": "CARD CHANGES",
+      "body": "- Wooden Barricade: now has 15 Thorns, so cards that hit it are hurt back\n- Rolling Shelf: now a Blocker, and health is up from 80 to 100\n- Boomstick: Both Barrels does 150 damage, up from 80, and costs 2 energy, up from 1\n- Breach Charge: 55 damage, down from 75, but the cards on either side of the target now take 25\n- Javelin: 100 damage, down from 190\n- Conscript Patrolman: Burst Fire does 3 shots of 10, down from 15\n- Conscript Escort: Close Protection is now two abilities, Guard for an ally and Return Fire, which shoots back at the next enemy to hurt the Escort"
+    },
+    {
+      "date": "DEC 31, 2026",
+      "title": "DEEPER RUNS",
+      "body": "- Regular enemies no longer use spells. They bring one trinket per depth instead, from depth 1 up to 6\n- Enemies can start with one more card on the board for every 2 depths. Bosses still start with none\n- Enemy cards that start on the board now wake up in turn: the first two after 1 turn, the third after 2, the fourth after 3\n- A card with a long deploy time stays Surprised for at least that long. This applies in story missions and the Gauntlet too\n- Minibosses and bosses still use spells and trinkets"
+    },
+    {
+      "date": "DEC 31, 2026",
       "title": "BALANCE & UNDEAD PACK",
       "body": "- GSG-9 Marksman: health down from 150 to 120, damage down from 50 to 40\n- Navy Seal: health up from 115 to 130\n- North Wall: survive 13 turns instead of 15. Enemy reinforcements start later, build up more slowly and no longer stack\n- The Undead Pack now draws from a basic set of 47 undead cards: zombies, headcrabs and skeletons, with a few bigger threats. Look to the themed packs for particular cards"
     },
@@ -157,6 +167,11 @@
     }
   ],
   "news": [
+    {
+      "date": "DEC 31, 2026",
+      "title": "FAIRER STARTS, NEW TRICKS",
+      "body": "Deeper runs have changed. Enemies can now start with more cards on the board the deeper you go, but those cards wake up one after another instead of all at once. Regular enemies have also swapped their spells for trinkets, with one more at every depth.\n\nBarricades are finally worth a slot: the Wooden Barricade hurts whatever hits it, and the Rolling Shelf is now a Blocker. Boomstick hits nearly twice as hard, and Breach Charge now catches the cards beside its target.\n\nThe CHANGELOG tab has the details."
+    },
     {
       "date": "DEC 30, 2026",
       "title": "BOSS FIGHTS & THE GAUNTLET",
