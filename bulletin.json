@@ -7,6 +7,16 @@
     },
     {
       "date": "DEC 30, 2026",
+      "title": "BOSS FIGHTS",
+      "body": "- 15 bosses to fight with your active deck, under MULTIPLAYER > BOSSES\n- Beat a boss on Normal to open Hard, where it has more life, spells and trinkets and plays better\n- The first win pays 20 Card Essence on Normal and 30 on Hard\n- Later wins pay 10, within the daily limit of 60 shared with player matches\n- You can look through a boss's deck before you fight it\n- Boss wins count toward your contracts\n- VS BOT has been removed, as boss fights and the Gauntlet take its place"
+    },
+    {
+      "date": "DEC 30, 2026",
+      "title": "THE GAUNTLET",
+      "body": "- Fight one opponent after another under MULTIPLAYER > GAUNTLET, until you lose\n- Your deck is locked in when you start\n- Every opponent is stronger than the last, and every fifth one is a boss\n- Each opponent you get past for the first time pays 10 Card Essence, or 20 for a boss\n- Beating a boss again in a later gauntlet pays 10, within the daily limit\n- You can stop between fights and continue later\n- New Gauntlet leaderboard under RUNS > LEADERBOARDS, where you can see the decks behind the scores"
+    },
+    {
+      "date": "DEC 30, 2026",
       "title": "KLEINERS",
       "body": "- Kleiner Shotgunner: its blaster also hits the cards beside its target, and Stock Bash adds Enfeeble\n- Kleiner Gunslinger: fires two pistols at once and can dodge\n- Kleiner Medic: never attacks, heals an ally for 30 every turn, and can heal 40 more for 1 energy\n- Kleiner Shielder: a Blocker with a club and a shield\n- Kleiner Bond: each Kleiner gets 10 overhealth for every other Kleiner on your side\n- The Barricader now always brings a Wooden Barricade and puts it in front of itself if it can\n- Find them all in the Liberator Pack"
     },
@@ -147,6 +157,11 @@
     }
   ],
   "news": [
+    {
+      "date": "DEC 30, 2026",
+      "title": "BOSS FIGHTS & THE GAUNTLET",
+      "body": "You asked for a way to use your own decks without waiting for another player. Now there are two, both under MULTIPLAYER.\n\nBOSS FIGHTS puts your deck against 15 of the toughest enemies in the game, on Normal or Hard.\n\nTHE GAUNTLET shows how long your deck can last. Opponents keep coming, each stronger than the one before, and a single loss ends it. The best scores go on a new leaderboard.\n\nBoth pay Card Essence, and they take the place of VS BOT.\n\nThe CHANGELOG tab has the details."
+    },
     {
       "date": "DEC 30, 2026",
       "title": "KLEINERS & CONSCRIPTS",
