@@ -1,6 +1,11 @@
 {
   "changelog": [
     {
+      "date": "JAN 1, 2027",
+      "title": "ROUNDS HIT EVERY TARGET",
+      "body": "- Incendiary Rounds and Shock Rounds now add their Burn or Shock to every card the autoattack damages, not only the one it aims at\n- This covers shotgun blasts such as those of Phoenix Connexion, Phoenix Juggernaut and the Liberator Engineer\n- Each card takes Burn or Shock equal to the damage it took\n- Cards hit by Cleave or Pierce trinkets get it too"
+    },
+    {
       "date": "DEC 31, 2026",
       "title": "CARD CHANGES",
       "body": "- Wooden Barricade: now has 15 Thorns, so cards that hit it are hurt back\n- Rolling Shelf: now a Blocker, and health is up from 80 to 100\n- Boomstick: Both Barrels does 150 damage, up from 80, and costs 2 energy, up from 1\n- Breach Charge: 55 damage, down from 75, but the cards on either side of the target now take 25\n- Javelin: 100 damage, down from 190\n- Conscript Patrolman: Burst Fire does 3 shots of 10, down from 15\n- Conscript Escort: Close Protection is now two abilities, Guard for an ally and Return Fire, which shoots back at the next enemy to hurt the Escort"
